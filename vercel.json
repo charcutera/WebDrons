@@ -6,6 +6,9 @@
     { "source": "/presupuesto", "destination": "/index.html" },
     { "source": "/productos", "destination": "/index.html" },
     { "source": "/faq", "destination": "/index.html" },
-    { "source": "/sobre-nosotros", "destination": "/index.html" }
+    { "source": "/sobre-nosotros", "destination": "/index.html" },
+    { "source": "/politica-de-cookies", "destination": "/index.html" },
+    { "source": "/proteccion-de-datos", "destination": "/index.html" },
+    { "source": "/aviso-legal", "destination": "/index.html" }
   ]
 }

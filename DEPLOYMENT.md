@@ -37,7 +37,7 @@ The table has row-level security enabled and grants no access to anonymous or au
    - `RESEND_API_KEY`
    - `QUOTE_FROM_EMAIL`
    - `QUOTE_RECIPIENT_EMAIL` (`info@segurosdron.es`)
-3. Deploy. `vercel.json` builds the Vite site at the domain root and rewrites the app's client-side routes to `index.html`.
+3. Deploy. `vercel.json` builds the Vite site at the domain root and rewrites the app's client-side routes, including the legal pages, to `index.html`.
 4. Submit a test quote and verify that it appears in the Supabase table and arrives at the recipient email.
 
 Do not commit real credentials or paste them into source files or chat. GitHub Pages remains a static demo and cannot run the email/database API.
